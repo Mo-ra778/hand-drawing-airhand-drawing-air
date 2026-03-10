@@ -1,0 +1,14 @@
+# نموذج MediaPipe (كبير الحجم - يتم تحميله تلقائياً)
+hand_landmarker.task
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# الرسومات المحفوظة (اختياري)
+# saved_drawings/
